@@ -1,4 +1,3 @@
-## TTU Project Lab 1 Verilog Tutorial
 This guide is meant to work as a basic guide for the Verilog that you'll use in
 Project Lab 1. You can use this wiki to learn Verilog and the example code files
 to see how it's implemented. **Do not use the example code directly for your
