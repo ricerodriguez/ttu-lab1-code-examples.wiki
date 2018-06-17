@@ -156,3 +156,8 @@ understand, you should be aware of this difference between blocking and
 non-blocking assignments. If you ever run into issues with this, it will
 probably be in your test bench since you won't be using delays outside of test
 benches.
+
+### Resources
+1. https://www.hdlworks.com/hdl_corner/verilog_ref/items/ProceduralAssignment.htm
+2. https://inst.eecs.berkeley.edu/~cs150/Documents/Nets.pdf
+3. www.sutherland-hdl.com/papers/1996-CUG-presentation_nonblocking_assigns.pdf
