@@ -1,5 +1,3 @@
-## Part 0: Verilog Basics
-
 ### Hardware Description Language (HDL)
 The number one thing to know is that Verilog is absolutely *not* a programming
 language. It's a **hardware description language (HDL)**. You'll be using this
